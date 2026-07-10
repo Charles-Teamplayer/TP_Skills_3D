@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-07-04T13:17:49Z",
+  "lastUpdated": "2026-07-10T17:28:21Z",
   "skills": {
     "index": {
       "count": 13,
@@ -10,8 +10,8 @@
       "lastAccess": "2026-06-20T14:04:17Z"
     },
     "02_imsms_backend": {
-      "count": 2,
-      "lastAccess": "2026-06-17T09:46:37Z"
+      "count": 3,
+      "lastAccess": "2026-07-10T17:28:21Z"
     },
     "03_imsms_agent": {
       "count": 6,
@@ -90,8 +90,8 @@
       "lastAccess": "2026-06-25T01:50:04Z"
     },
     "BALTHASAR": {
-      "count": 23,
-      "lastAccess": "2026-06-25T08:42:36Z"
+      "count": 24,
+      "lastAccess": "2026-07-10T17:28:00Z"
     },
     "VERDANDI": {
       "count": 11,
@@ -103,7 +103,7 @@
     },
     "URD": {
       "count": 9,
-      "lastAccess": "2026-06-25T01:50:04Z"
+      "lastAccess": "2026-07-10T17:28:21Z"
     },
     "html_report_template": {
       "count": 4,
