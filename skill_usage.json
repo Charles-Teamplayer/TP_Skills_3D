@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-07-17T03:41:16Z",
+  "lastUpdated": "2026-07-17T04:31:02Z",
   "skills": {
     "index": {
       "count": 13,
@@ -82,24 +82,24 @@
       "lastAccess": "2026-06-20T22:59:35Z"
     },
     "MELCHIOR": {
-      "count": 19,
-      "lastAccess": "2026-07-12T11:10:59Z"
+      "count": 22,
+      "lastAccess": "2026-07-17T04:29:30Z"
     },
     "SKULD": {
       "count": 16,
       "lastAccess": "2026-07-15T10:10:17Z"
     },
     "BALTHASAR": {
-      "count": 34,
-      "lastAccess": "2026-07-17T03:41:14Z"
+      "count": 38,
+      "lastAccess": "2026-07-17T04:29:37Z"
     },
     "VERDANDI": {
-      "count": 13,
-      "lastAccess": "2026-07-13T04:18:12Z"
+      "count": 14,
+      "lastAccess": "2026-07-17T04:27:43Z"
     },
     "CASPER": {
-      "count": 11,
-      "lastAccess": "2026-07-17T03:41:16Z"
+      "count": 15,
+      "lastAccess": "2026-07-17T04:29:48Z"
     },
     "URD": {
       "count": 10,
@@ -132,6 +132,10 @@
     "55_tp_manager": {
       "count": 1,
       "lastAccess": "2026-07-01T14:11:35Z"
+    },
+    "56_tts_stt_voicetp": {
+      "count": 1,
+      "lastAccess": "2026-07-17T04:31:02Z"
     }
   }
 }
