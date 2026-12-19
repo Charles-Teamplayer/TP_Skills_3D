@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T08:29:01Z",
+  "lastUpdated": "2026-12-14T00:08:22Z",
   "skills": {
     "index": {
       "count": 13,
@@ -82,8 +82,8 @@
       "lastAccess": "2026-06-20T22:59:35Z"
     },
     "MELCHIOR": {
-      "count": 26,
-      "lastAccess": "2026-12-10T08:29:01Z"
+      "count": 29,
+      "lastAccess": "2026-12-14T00:08:22Z"
     },
     "SKULD": {
       "count": 18,
@@ -140,6 +140,10 @@
     "54_token_controller": {
       "count": 1,
       "lastAccess": "2026-07-19T09:06:34Z"
+    },
+    "codex_integration_guide": {
+      "count": 1,
+      "lastAccess": "2026-12-13T11:11:22Z"
     }
   }
 }
